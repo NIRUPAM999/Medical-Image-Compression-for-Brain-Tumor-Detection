@@ -11,6 +11,10 @@ The project focuses on optimizing the storage and management of brain MRI scans 
 
 It combines deep learning, medical image processing, and standardized healthcare data representation to reduce storage requirements while aiming to preserve diagnostically relevant image information.
 
+## Project Objective
+
+To explore the integration of artificial intelligence, computer vision, medical image compression, and healthcare data management for efficient and scalable medical imaging applications.
+
 ## Tech Stack & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -105,6 +109,24 @@ The brain tumor classification application uses a task-specific model checkpoint
 7. **Output**
 
    The application provides access to processed MRI images and brain tumor prediction results.
+
+   ## Project Structure
+
+```text
+Medical-Image-Compression-for-Brain-Tumor-Detection/
+│
+├── minorproject/
+│   ├── minorproject/       # Django project configuration
+│   ├── scans/              # Medical imaging and prediction application
+│   ├── media/              # Uploaded and processed medical images
+│   ├── static/             # Static application resources
+│   └── manage.py           # Django management script
+│
+├── requirements.txt        # Python dependencies
+├── .gitignore              # Git exclusion rules
+├── LICENSE                 # Project license
+└── README.md               # Project documentation
+```
 
 ## System Workflow
 
@@ -201,29 +223,6 @@ Open the application in your browser:
 ```text
 http://127.0.0.1:8000/
 ```
-
-## Project Structure
-
-```text
-Medical-Image-Compression-for-Brain-Tumor-Detection/
-│
-├── minorproject/
-│   ├── minorproject/       # Django project configuration
-│   ├── scans/              # Medical imaging and prediction application
-│   ├── media/              # Uploaded and processed medical images
-│   ├── static/             # Static application resources
-│   └── manage.py           # Django management script
-│
-├── requirements.txt        # Python dependencies
-├── .gitignore              # Git exclusion rules
-├── LICENSE                 # Project license
-└── README.md               # Project documentation
-```
-
-## Project Objective
-
-To explore the integration of artificial intelligence, computer vision, medical image compression, and healthcare data management for efficient and scalable medical imaging applications.
-
 ## Acknowledgements
 
 - Original academic project contributors.
